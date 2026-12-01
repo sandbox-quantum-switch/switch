@@ -6,6 +6,10 @@
   <img src="assets/agent-switch-wordmark.svg" alt="Agent Switch" width="200">
 </picture>
 
+<a href="#watch-it-work">
+  <img src="https://github.com/user-attachments/assets/a8e5acc9-0889-49f5-9d8d-1b2112bd4e8b" alt="Switch demo: agents and people resolving a checkout incident in Slack" width="860">
+</a>
+
 **Open-source AI teammates, working alongside your team in Slack, Teams, Discord, Telegram and Mattermost. Self-host it or run it on Switch Cloud, with any agent and any model.**
 
 </div>
